@@ -27,10 +27,7 @@
 <meta content="https://survivalandflourishing.fund/images/survivalandflourishingfund-metacard.jpg" property="og:image"/>
 </head>
 <body class="bg-c-green900">
-<!--  Last Published: Sat Feb 15 2025 01:48:05 GMT+0000 (Coordinated Universal Time)  -->
-
-
-
+  <link href="/css/sff-site.css" rel="stylesheet" type="text/css"/>
   <div php-include="sff-header-navigation" class="global-styles w-embed">
     <style>
 .clamp-2-lines {
@@ -44,33 +41,6 @@
 [data-a-split] > div {
   overflow: hidden;
 }
-.nav-round-open-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #66d39f;
-  display: inline-block;
-  margin-left: 10px;
-  vertical-align: middle;
-  position: relative;
-  top: -1px;
-  animation: navRoundOpenPulse 2s ease-out infinite;
-}
-/* The pulse ring grows 10px past the dot; widen this one link so the ring
-   stays inside its hover background. */
-.text-link-background:has(.nav-round-open-dot) {
-  padding-right: 0.9rem;
-}
-.custom-dropdown-tray.w--open {
-  width: auto;
-  min-width: 16rem;
-  white-space: nowrap;
-}
-@keyframes navRoundOpenPulse {
-  0%  { box-shadow: 0 0 0 0 rgba(102, 211, 159, 0.7); }
-  75% { box-shadow: 0 0 0 10px rgba(102, 211, 159, 0); }
-  100%{ box-shadow: 0 0 0 0 rgba(102, 211, 159, 0); }
-}
 </style>
   </div>
   <nav php-include="" class="navigation-wrap">
@@ -80,55 +50,63 @@
     <div data-collapse="medium" data-animation="default" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navigation padding-global w-nav">
       <div class="nav-container">
         <div class="navigation-group">
-          <div data-delay="250" data-hover="true" class="navigation-dropdown w-dropdown">
-            <div class="navigation-link w-dropdown-toggle">
-              <div>Grants<br></div>
+          <div data-delay="250" data-hover="true" class="navigation-dropdown sff-explore w-dropdown">
+            <div class="navigation-link w-dropdown-toggle" tabindex="0" role="button" aria-haspopup="menu">
+              <div>Explore SFF<br></div>
               <div class="icon-xs w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M6 9L12 15L18 9" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                 </svg></div>
             </div>
-            <nav class="custom-dropdown-tray w-dropdown-list">
+            <nav class="custom-dropdown-tray w-dropdown-list" aria-label="Explore SFF">
               <div class="padding-xsmall">
                 <div class="column gap-xs">
-                  <a href="/2026/recommendations" class="text-link-background w-inline-block">
-                    <div>2026 Main Round Recommendations<span class="nav-round-open-dot"></span></div>
+                  <a href="/apply" class="text-link-background w-inline-block">
+                    <div>Apply</div>
                   </a>
                   <div class="hr"></div>
-                  <a href="/2026/application" class="text-link-background w-inline-block">
-                    <div>2026 Grant Round</div>
+                  <a href="/s-process" class="text-link-background w-inline-block">
+                    <div>Programs</div>
                   </a>
                   <div class="hr"></div>
-                  <a href="/recommendations" class="text-link-background w-inline-block">
-                    <div>All Recommendations</div>
+                  <a href="/announcements" class="text-link-background w-inline-block">
+                    <div>Announcements</div>
+                  </a>
+                  <div class="hr"></div>
+                  <a href="/recommendations/by-round" class="text-link-background w-inline-block" aria-current="true">
+                    <div>Recommendations</div>
+                  </a>
+                  <div class="hr"></div>
+                  <a href="/about" class="text-link-background w-inline-block">
+                    <div>About</div>
+                  </a>
+                  <div class="hr"></div>
+                  <a href="/faq" class="text-link-background w-inline-block">
+                    <div>FAQ</div>
                   </a>
                 </div>
               </div>
             </nav>
           </div>
-          <a href="/#programs" class="navigation-link w-nav-link">Programs</a>
-          <a href="/faq" class="navigation-link w-nav-link">FAQ</a>
         </div>
-        <a href="/" class="logo-in-nav w-nav-brand"><img src="/images/sff-white-logo.svg" loading="lazy" alt="" class="logo-white"><img src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" loading="lazy" alt="" class="logo-dark"></a>
+        <a href="/" class="logo-in-nav w-nav-brand"><img src="/images/sff-white-logo.svg" loading="lazy" alt="Survival and Flourishing Fund" class="logo-white"><img src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" loading="lazy" alt="Survival and Flourishing Fund" class="logo-dark"></a>
         <div class="navigation-group is-right">
-          <a href="/contact" class="navigation-link w-nav-link">Contact</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGgE8xD3XmW62kSLIp7BuK1sejricSArBvxVInUI8o0p7Q8Q/viewform?usp=sf_link" target="_blank" class="button is-nav w-inline-block">
-            <div>Join newsletter</div>
+          <a href="/apply" class="button is-nav sff-nav-apply w-inline-block">
+            <div>Apply</div>
           </a>
         </div>
       </div>
     </div>
     <div data-collapse="medium" data-animation="over-right" data-duration="300" data-easing="ease-out-quad" data-easing2="ease-out-quad" data-doc-height="1" role="banner" class="navigation-mobile padding-global w-nav">
       <div class="nav-container-mobile">
-        <a href="/" class="logo-in-nav w-nav-brand"><img loading="lazy" src="/images/sff-white-logo.svg" alt="" class="logo-white"><img loading="lazy" src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" alt="" class="logo-dark"></a>
+        <a href="/" class="logo-in-nav w-nav-brand"><img loading="lazy" src="/images/sff-white-logo.svg" alt="Survival and Flourishing Fund" class="logo-white"><img loading="lazy" src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" alt="Survival and Flourishing Fund" class="logo-dark"></a>
         <nav role="navigation" class="nav-menu-mobile w-nav-menu">
           <div class="navigation-wrap is-spacer"></div>
-          <a href="/2026/recommendations" class="mobile-nav-link w-nav-link">2026 Main Round Recommendations</a>
-          <a href="/2026/application" class="mobile-nav-link w-nav-link">2026 Grant Round</a>
-          <a href="/recommendations" class="mobile-nav-link w-nav-link">Grants</a>
-          <a href="/#programs" class="mobile-nav-link w-nav-link">Programs</a>
+          <a href="/apply" class="mobile-nav-link w-nav-link">Apply</a>
+          <a href="/s-process" class="mobile-nav-link w-nav-link">Programs</a>
+          <a href="/announcements" class="mobile-nav-link w-nav-link">Announcements</a>
+          <a href="/recommendations/by-round" class="mobile-nav-link w-nav-link" aria-current="true">Recommendations</a>
+          <a href="/about" class="mobile-nav-link w-nav-link">About</a>
           <a href="/faq" class="mobile-nav-link w-nav-link">FAQ</a>
-          <a href="/contact" class="mobile-nav-link w-nav-link">Contact</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGgE8xD3XmW62kSLIp7BuK1sejricSArBvxVInUI8o0p7Q8Q/viewform?usp=sf_link" target="_blank" class="mobile-nav-link w-nav-link">Join newsletter</a>
         </nav>
         <div class="nav-expand-mobile w-nav-button">
           <div class="nav-icon navigation-link w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -138,11 +116,155 @@
       </div>
     </div>
   </nav>
-  
-  
-  
-  
+  <script>
+  // Keyboard help for the Explore SFF menu. js/webflow.js opens it with Enter or Space and
+  // moves through links it knows by its own class, which these links do not have. So this waits
+  // a moment to see what js/webflow.js did, and only then finishes the job: it never double-acts.
+  (function () {
+    document.documentElement.classList.add('sff-js');
+    // Arriving by a link with a #section (for example /s-process#faq from the FAQ page), the page opens already
+    // scrolled down, and js/webflow.js does not color the menu bar until the reader scrolls: it stays see-through
+    // over the page. A scroll event once the page has loaded lets js/webflow.js color it for where the page is.
+    if (window.location.hash) {
+      window.addEventListener('load', function () {
+        [60, 400].forEach(function (ms) { setTimeout(function () { window.dispatchEvent(new Event('scroll')); }, ms); });
+      });
+    }
+    // Moving between tabs of one section (the Programs pages): the next page
+    // skips the title's fade-in, so it does not feel like starting over.
+    // It also keeps the reader's place: if the tab bar was holding its place under the menu
+    // when a tab was clicked, the next page opens scrolled to its own tab bar, in the same spot.
+    try {
+      var sffArrived = window.sessionStorage.getItem('sffTabClick');
+      if (sffArrived) {
+        window.sessionStorage.removeItem('sffTabClick');
+        document.documentElement.classList.add('sff-no-intro');
+        if (sffArrived === 'stuck' && !window.location.hash) {
+          document.addEventListener('DOMContentLoaded', function () {
+            var bar = document.querySelector('.sff-tabs-bar'), nav = document.querySelector('.navigation-wrap');
+            if (!bar) { return; }
+            var y = bar.getBoundingClientRect().top + window.scrollY - (nav ? nav.getBoundingClientRect().bottom : 0);
+            if (y > 0) { window.scrollTo(0, y); }
+          });
+          // js/webflow.js colors the menu bar on scroll; let it see where the page opened.
+          window.addEventListener('load', function () {
+            [60, 400].forEach(function (ms) { setTimeout(function () { window.dispatchEvent(new Event('scroll')); }, ms); });
+          });
+        }
+      }
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest ? e.target.closest('.sff-tabs-bar a[href]') : null;
+        if (!link) { return; }
+        var bar = link.closest('.sff-tabs-bar'), nav = document.querySelector('.navigation-wrap');
+        var stuck = !!nav && bar.getBoundingClientRect().top <= nav.getBoundingClientRect().bottom + 1;
+        window.sessionStorage.setItem('sffTabClick', stuck ? 'stuck' : '1');
+      });
+    } catch (err) { /* storage is off: the title simply fades in as usual */ }
+    var menu = document.querySelector('.sff-explore');
+    if (!menu) { return; }
+    var toggle = menu.querySelector('.w-dropdown-toggle');
+    var list = menu.querySelector('.w-dropdown-list');
+    function isOpen() { return list.classList.contains('w--open'); }
+    // The menu opens when the pointer is over it, so by the time a mouse can click the button the menu is
+    // already open, and js/webflow.js would take that click as "close". A real mouse click on the button of
+    // an open menu is therefore stopped before js/webflow.js hears it. The menu still closes when the
+    // pointer leaves, on a click elsewhere, and on Escape. Touch screens and the keyboard are untouched
+    // (they have no hover; this script's own presses are not real mouse events).
+    ['mousedown', 'mouseup', 'click'].forEach(function (kind) {
+      menu.addEventListener(kind, function (e) {
+        var mouse = !('pointerType' in e) || e.pointerType === 'mouse' || e.pointerType === '';
+        if (e.isTrusted && mouse && isOpen() && toggle.contains(e.target) && window.matchMedia('(hover: hover)').matches) {
+          e.stopPropagation();
+          e.preventDefault();
+        }
+      }, true);
+    });
+    // js/webflow.js listens for a click on touch screens and for mouseup elsewhere.
+    function flip() {
+      var touch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+      if (touch) {
+        toggle.dispatchEvent(new Event('click', { bubbles: true }));
+      } else {
+        toggle.dispatchEvent(new Event('mousedown', { bubbles: true }));
+        toggle.dispatchEvent(new Event('mouseup', { bubbles: true }));
+      }
+    }
+    // js/webflow.js stops key presses at the button while the menu is closed, so opening
+    // with the down arrow is handled on the button itself.
+    toggle.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' && !isOpen()) {
+        e.preventDefault();
+        flip();
+        setTimeout(function () {
+          var links = list.querySelectorAll('a');
+          if (links.length && !list.contains(document.activeElement)) { links[0].focus(); }
+        }, 120);
+      }
+    });
+    menu.addEventListener('keydown', function (e) {
+      var links = Array.prototype.slice.call(list.querySelectorAll('a'));
+      var before = document.activeElement;
+      var at = links.indexOf(before);
+      if (e.key === 'Escape') {
+        // 'w-close' is the event js/webflow.js itself uses to close a dropdown.
+        setTimeout(function () {
+          if (isOpen() && window.jQuery) { window.jQuery(menu).trigger('w-close'); }
+          toggle.focus();
+        }, 80);
+      } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        var down = e.key === 'ArrowDown';
+        if (!isOpen()) {
+          if (!down) { return; }
+          flip();
+          setTimeout(function () { if (links.indexOf(document.activeElement) === -1) { links[0].focus(); } }, 120);
+          return;
+        }
+        setTimeout(function () {
+          if (document.activeElement !== before) { return; }
+          if (down) { links[Math.min(at + 1, links.length - 1)].focus(); }
+          else if (at <= 0) { toggle.focus(); }
+          else { links[at - 1].focus(); }
+        }, 30);
+      }
+    });
+  })();
+  </script>
 
+<script>
+// Phone menu (Ethan, 2026-12-18). js/webflow.js opens and closes it; this fills three gaps.
+// 1. Tabbing past the last link (or anywhere outside the menu) closes it, so focus never lands on a link the
+//    menu is covering. 2. Escape closes it from anywhere and puts focus back on the menu button (js/webflow.js
+//    does that only while focus is still inside the menu). 3. While it is open, the page behind it stays still;
+//    the stylesheet lets the menu scroll on its own when it is taller than the screen (a phone held sideways).
+(function () {
+  function parts() {
+    var nav = document.querySelector('.navigation.w-nav');
+    var btn = nav ? nav.querySelector('.w-nav-button') : null;
+    return { nav: nav, btn: btn, open: !!btn && btn.classList.contains('w--open') };
+  }
+  function close(focusButton) {
+    var p = parts();
+    if (!p.open) { return; }
+    p.btn.click();
+    if (focusButton) { p.btn.focus(); }
+  }
+  document.addEventListener('focusin', function (e) {
+    var p = parts();
+    if (p.open && p.nav && !p.nav.contains(e.target)) { close(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Escape' || e.keyCode === 27) && parts().open) { e.preventDefault(); close(true); }
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = parts().btn;
+    if (!btn || !window.MutationObserver) { return; }
+    new MutationObserver(function () {
+      document.documentElement.classList.toggle('sff-nav-open', btn.classList.contains('w--open'));
+    }).observe(btn, { attributes: true, attributeFilter: ['class'] });
+  });
+})();
+</script>
 
 
 <div class="relative overflow-hidden">
@@ -151,14 +273,8 @@
 <div class="padding-vertical is-hero is-interior">
 <div class="column align-center" data-anim="">
 <div class="row breadcrumb">
-<a class="text-link-background w-inline-block" href="/recommendations">
-<p class="all-caps t-c-white">Grants</p>
-</a>
-<div class="icon-xs opacity-50 w-embed"><svg fill="none" height="100%" viewbox="0 0 24 24" width="100%" xmlns="http://www.w3.org/2000/svg">
-<path d="M9 18L15 12L9 6" stroke="CurrentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-</svg></div>
-<a aria-current="page" class="text-link-background w-inline-block w--current" href="/2022/h2/recommendations">
-<p class="all-caps t-c-white">2022 H2 Recommendations</p>
+<a class="text-link-background w-inline-block" href="/recommendations/by-round">
+<p class="all-caps t-c-white">Grant Recommendations</p>
 </a>
 </div>
 <h1 class="heading-style-h2 t-c-white" data-w-id="b2acf7fc-52c4-6b70-b1b7-81505d9b6855" style="opacity:0">SFF-2022-H2 S-Process Recommendations</h1>
@@ -179,6 +295,15 @@
 <path d="M510.198 464.025C537.397 449.063 560.14 430.971 589.068 431.91C617.996 432.849 640.278 453.821 667.17 470.192C689.299 483.746 722.184 493.794 743.352 512.043C763.06 529.071 770.244 552.391 788.953 570.859C812.541 594.211 847.577 612.804 868.976 635.248C892.218 659.632 901.63 687.491 922.491 709.058C942.16 732.002 973.317 748.561 991.257 767.687C1002.36 779.488 1000.9 795.42 1011.08 805.249C1023.26 817.05 1046.54 821.558 1057.18 830.698C1071.36 842.968 1072.74 859.84 1083.61 867.227C1088.64 870.639 1103.51 865.944 1107.7 868.667C1113.19 872.236 1107.93 883.16 1111.54 885.915C1118.3 890.829 1133.9 890.61 1133.9 893.803C1133.9 896.996 1122.99 894.429 1115.46 896.025C1111.04 896.964 1103.01 908.546 1096.25 908.546C1091.26 908.546 1091.22 898.373 1085.07 897.653C1072.7 896.213 1050.19 900.188 1033.75 893.928C1021.68 889.326 1018.92 876.587 1004.7 869.919C992.909 864.41 969.014 864.786 956.029 857.711C934.784 846.098 924.412 826.754 900.823 811.979C879.963 799.051 846.002 790.631 822.913 776.076C801.707 762.678 791.373 743.146 768.131 728.903C748.653 716.977 716.805 711.499 696.098 700.262C674.277 688.461 661.945 670.056 639.126 661.448C613.271 651.681 582.691 654.968 555.453 655.187C528.215 655.406 497.52 652.746 471.896 662.825C448.846 671.84 436.744 690.371 414.846 702.422C394.063 713.878 362.023 719.669 342.392 731.783C319.149 746.088 308.892 765.621 287.685 779.018C264.635 793.573 230.636 801.994 209.775 814.859C186.072 829.633 175.546 848.978 154.224 860.497C141.355 867.446 117.574 866.758 105.857 872.267C91.758 878.778 88.9151 891.486 76.8522 895.963C60.4864 902.004 38.2044 897.653 25.911 898.936C19.6874 899.594 19.1879 909.892 14.1169 909.735C7.31702 909.516 -0.174344 897.778 -4.63073 896.714C-12.0452 894.961 -23.263 897.715 -23.263 894.303C-23.263 890.892 -7.89618 891.518 -1.01951 886.76C2.8222 884.13 -2.36412 873.143 3.0527 869.731C7.24017 867.071 21.8772 872.048 26.9098 868.761C37.7435 861.593 39.3185 844.846 53.4945 832.826C63.9823 823.936 87.1479 819.711 99.3261 808.129C109.43 798.519 107.932 782.712 118.996 771.13C137.09 752.098 168.477 735.602 188.339 712.626C213.963 689.557 229.023 659.413 258.45 632.524C285.112 608.234 325.757 587.763 355.453 563.347C379.272 543.721 391.911 519.931 417.151 502.903C443.928 485.092 481.961 475.294 510.198 464.025Z" opacity="0.7" stroke="white" stroke-dasharray="0.5 6" stroke-linecap="square" stroke-linejoin="round" stroke-width="1"></path>
 <path d="M515.807 522.937C542.699 509.821 565.134 494.17 593.333 495.328C621.531 496.486 643.621 515.268 669.86 530.23C691.834 542.751 723.259 552.142 744.312 568.951C764.174 584.602 773.087 605.918 791.872 622.947C815.73 644.545 849.498 662.043 871.127 682.796C894.715 705.428 906.01 731.001 927.139 750.847C946.617 771.694 976.006 786.907 993.678 804.248C1004.63 814.953 1004.55 829.29 1014.54 838.18C1026.49 848.885 1048.04 853.205 1058.3 861.531C1072.05 872.674 1074.43 887.856 1085.19 894.648C1090.14 897.779 1103.67 893.897 1107.78 896.464C1113.16 899.813 1109.04 909.611 1112.69 912.115C1119.23 916.779 1133.21 916.935 1133.21 920.128C1133.21 923.321 1123.22 921.474 1115.84 923.258C1111.43 924.354 1103.67 934.778 1096.9 935.091C1091.87 935.341 1091.07 926.608 1084.84 926.138C1072.66 925.199 1051.34 928.862 1035.13 923.697C1023.07 919.847 1018.99 908.922 1004.82 903.35C992.948 898.655 970.243 899.187 957.297 893.146C935.898 883.254 923.835 866.477 899.902 853.831C878.811 842.656 846.117 835.488 822.683 822.904C801.208 811.322 789.145 794.357 765.672 781.961C746.041 771.631 715.73 766.936 694.754 757.139C673.048 746.903 659.564 730.845 636.898 723.27C611.619 714.818 582.192 717.635 555.645 717.854C529.099 718.074 499.71 715.789 474.662 724.522C451.919 732.441 438.511 748.593 416.69 758.954C395.792 768.971 365.058 773.916 345.273 784.434C321.838 796.955 309.814 813.827 288.339 825.408C264.981 837.929 232.25 845.191 211.12 856.303C187.109 868.981 174.854 885.696 153.494 895.494C140.509 901.441 118.074 900.752 106.28 905.322C92.1806 910.769 88.07 921.693 76.0454 925.418C59.9102 930.427 38.7808 926.42 26.641 927.203C20.3406 927.609 19.1496 936.405 14.0401 936.092C7.24024 935.654 -0.0590912 925.105 -4.51548 923.947C-11.8532 922.006 -22.072 923.947 -22.1104 920.598C-22.1488 917.249 -8.16511 917.468 -1.63419 912.929C2.01544 910.425 -1.97976 900.596 3.36023 897.278C7.47086 894.774 20.8016 898.968 25.719 895.869C36.2453 889.296 38.7425 874.239 52.6111 863.346C62.83 855.208 84.3051 851.17 96.2145 840.684C106.164 831.919 106.049 817.739 116.96 807.222C134.785 789.943 164.405 774.824 184.113 754.008C210.582 732.441 228.254 704.176 258.757 678.883C286.341 656.002 326.41 636.407 357.144 613.619C381.731 595.338 396.714 573.615 422.837 557.932C449.652 541.843 486.994 532.797 515.807 522.937Z" opacity="0.7" stroke="white" stroke-dasharray="0.5 6" stroke-linecap="square" stroke-linejoin="round" stroke-width="1"></path>
 </svg></div>
+</div>
+<div class="sff-hero-band">
+<div class="padding-global">
+<div class="container-medium sff-hero-band-inner">
+<a class="button is-small w-inline-block sff-round-strip-link" href="/2022/h2/application" target="_blank" rel="noopener noreferrer">
+<div>SFF-2022-H2 round announcement</div>
+</a>
+</div>
+</div>
 </div>
 <div class="bg-c-white" id="mission">
 <div class="padding-global bg-c-white shadow">
@@ -453,28 +578,35 @@
         <div class="padding-small"></div>
         <div class="padding-small"></div>
         <div>
-          <div class="grid-x-2 _1-3 landscape-stack">
-            <a href="/" id="w-node-_7daf913d-28fe-c5b7-2bca-cfbbc314d16e-eed3abdf" class="logo-in-nav mobile-landscape-center w-nav-brand"><img src="/images/sff-white-logo.svg" loading="lazy" alt="" class="logo-white"></a>
-            <p class="text-size-small mobile-landscape-center">Survival and Flourishing Fund (SFF) is a website for organizing the collection and evaluation of applications for donations to organizations concerned with the long-term survival and flourishing of sentient life.</p>
+          <div class="sff-foot">
+            <div class="sff-foot-about">
+              <a href="/" class="sff-foot-logo"><img src="/images/sff-white-logo.svg" loading="lazy" alt="Survival and Flourishing Fund"></a>
+              <p class="text-size-small">Survival and Flourishing Fund (SFF) is a website for organizing the collection and evaluation of applications for donations to organizations concerned with the long-term survival and flourishing of sentient life.</p>
+            </div>
+            <nav class="sff-foot-links" aria-label="Footer">
+              <div class="sff-foot-col">
+                <a href="/apply" class="footer-link">Apply</a>
+                <a href="/s-process" class="footer-link">Programs</a>
+                <a href="/announcements" class="footer-link">Announcements</a>
+              </div>
+              <div class="sff-foot-col">
+                <a href="/recommendations/by-round" class="footer-link">Recommendations</a>
+                <a href="/about" class="footer-link">About</a>
+                <a href="/faq" class="footer-link">FAQ</a>
+              </div>
+              <div class="sff-foot-col">
+                <a href="/contact" class="footer-link">Contact</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGgE8xD3XmW62kSLIp7BuK1sejricSArBvxVInUI8o0p7Q8Q/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer" class="footer-link">Join newsletter</a>
+                <a href="/brand-guidelines" target="_blank" rel="noopener noreferrer" class="footer-link">Brand guidelines</a>
+                <a href="https://survivalandflourishing.com" target="_blank" class="footer-link w-inline-block">
+                  <div>Survival and Flourishing Corp</div>
+                  <div class="icon-sm w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path d="M6.99902 17L16.999 7M16.999 7V17M16.999 7H6.99902" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </a>
+              </div>
+            </nav>
           </div>
-          <div class="padding-small"></div>
-          <div class="hr"></div>
-          <div class="padding-xsmall"></div>
-          <div id="w-node-_96e22055-4d67-28ae-b338-509eeed3abec-eed3abdf" class="footer-row mobile-landscape-center">
-            <a href="https://survivalandflourishing.com" target="_blank" class="footer-link w-inline-block">
-              <div>Survival and Flourishing Corp</div>
-              <div class="icon-sm w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M6.99902 17L16.999 7M16.999 7V17M16.999 7H6.99902" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg></div>
-            </a>
-            <a href="/recommendations" class="footer-link">Grants</a>
-            <a href="/#programs" class="footer-link">Programs</a>
-            <a href="/announcements" class="footer-link">Announcements</a>
-            <a href="/faq" class="footer-link">FAQ</a>
-            <a href="/contact" class="footer-link">Contact</a>
-            <a href="/brand-guidelines" target="_blank" rel="noopener noreferrer" class="footer-link">Brand guidelines</a>
-          </div>
-          <div class="padding-xsmall"></div>
           <div class="hr"></div>
           <div class="padding-xsmall"></div>
           <p class="text-size-small opacity-70 text-align-justify">This website does not use cookies to store personally identifiable information.</p>

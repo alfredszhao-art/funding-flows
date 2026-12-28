@@ -27,10 +27,7 @@
 <meta content="https://survivalandflourishing.fund/images/survivalandflourishingfund-metacard.jpg" property="og:image"/>
 </head>
 <body class="bg-c-green900">
-<!--  Last Published: Sat Feb 15 2025 01:48:05 GMT+0000 (Coordinated Universal Time)  -->
-
-
-
+  <link href="/css/sff-site.css" rel="stylesheet" type="text/css"/>
   <div php-include="sff-header-navigation" class="global-styles w-embed">
     <style>
 .clamp-2-lines {
@@ -44,33 +41,6 @@
 [data-a-split] > div {
   overflow: hidden;
 }
-.nav-round-open-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #66d39f;
-  display: inline-block;
-  margin-left: 10px;
-  vertical-align: middle;
-  position: relative;
-  top: -1px;
-  animation: navRoundOpenPulse 2s ease-out infinite;
-}
-/* The pulse ring grows 10px past the dot; widen this one link so the ring
-   stays inside its hover background. */
-.text-link-background:has(.nav-round-open-dot) {
-  padding-right: 0.9rem;
-}
-.custom-dropdown-tray.w--open {
-  width: auto;
-  min-width: 16rem;
-  white-space: nowrap;
-}
-@keyframes navRoundOpenPulse {
-  0%  { box-shadow: 0 0 0 0 rgba(102, 211, 159, 0.7); }
-  75% { box-shadow: 0 0 0 10px rgba(102, 211, 159, 0); }
-  100%{ box-shadow: 0 0 0 0 rgba(102, 211, 159, 0); }
-}
 </style>
   </div>
   <nav php-include="" class="navigation-wrap">
@@ -80,55 +50,63 @@
     <div data-collapse="medium" data-animation="default" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navigation padding-global w-nav">
       <div class="nav-container">
         <div class="navigation-group">
-          <div data-delay="250" data-hover="true" class="navigation-dropdown w-dropdown">
-            <div class="navigation-link w-dropdown-toggle">
-              <div>Grants<br></div>
+          <div data-delay="250" data-hover="true" class="navigation-dropdown sff-explore w-dropdown">
+            <div class="navigation-link w-dropdown-toggle" tabindex="0" role="button" aria-haspopup="menu">
+              <div>Explore SFF<br></div>
               <div class="icon-xs w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M6 9L12 15L18 9" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                 </svg></div>
             </div>
-            <nav class="custom-dropdown-tray w-dropdown-list">
+            <nav class="custom-dropdown-tray w-dropdown-list" aria-label="Explore SFF">
               <div class="padding-xsmall">
                 <div class="column gap-xs">
-                  <a href="/2026/recommendations" class="text-link-background w-inline-block">
-                    <div>2026 Main Round Recommendations<span class="nav-round-open-dot"></span></div>
+                  <a href="/apply" class="text-link-background w-inline-block">
+                    <div>Apply</div>
                   </a>
                   <div class="hr"></div>
-                  <a href="/2026/application" class="text-link-background w-inline-block">
-                    <div>2026 Grant Round</div>
+                  <a href="/s-process" class="text-link-background w-inline-block">
+                    <div>Programs</div>
                   </a>
                   <div class="hr"></div>
-                  <a href="/recommendations" class="text-link-background w-inline-block">
-                    <div>All Recommendations</div>
+                  <a href="/announcements" class="text-link-background w-inline-block">
+                    <div>Announcements</div>
+                  </a>
+                  <div class="hr"></div>
+                  <a href="/recommendations/by-round" class="text-link-background w-inline-block" aria-current="true">
+                    <div>Recommendations</div>
+                  </a>
+                  <div class="hr"></div>
+                  <a href="/about" class="text-link-background w-inline-block">
+                    <div>About</div>
+                  </a>
+                  <div class="hr"></div>
+                  <a href="/faq" class="text-link-background w-inline-block">
+                    <div>FAQ</div>
                   </a>
                 </div>
               </div>
             </nav>
           </div>
-          <a href="/#programs" class="navigation-link w-nav-link">Programs</a>
-          <a href="/faq" class="navigation-link w-nav-link">FAQ</a>
         </div>
-        <a href="/" class="logo-in-nav w-nav-brand"><img src="/images/sff-white-logo.svg" loading="lazy" alt="" class="logo-white"><img src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" loading="lazy" alt="" class="logo-dark"></a>
+        <a href="/" class="logo-in-nav w-nav-brand"><img src="/images/sff-white-logo.svg" loading="lazy" alt="Survival and Flourishing Fund" class="logo-white"><img src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" loading="lazy" alt="Survival and Flourishing Fund" class="logo-dark"></a>
         <div class="navigation-group is-right">
-          <a href="/contact" class="navigation-link w-nav-link">Contact</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGgE8xD3XmW62kSLIp7BuK1sejricSArBvxVInUI8o0p7Q8Q/viewform?usp=sf_link" target="_blank" class="button is-nav w-inline-block">
-            <div>Join newsletter</div>
+          <a href="/apply" class="button is-nav sff-nav-apply w-inline-block">
+            <div>Apply</div>
           </a>
         </div>
       </div>
     </div>
     <div data-collapse="medium" data-animation="over-right" data-duration="300" data-easing="ease-out-quad" data-easing2="ease-out-quad" data-doc-height="1" role="banner" class="navigation-mobile padding-global w-nav">
       <div class="nav-container-mobile">
-        <a href="/" class="logo-in-nav w-nav-brand"><img loading="lazy" src="/images/sff-white-logo.svg" alt="" class="logo-white"><img loading="lazy" src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" alt="" class="logo-dark"></a>
+        <a href="/" class="logo-in-nav w-nav-brand"><img loading="lazy" src="/images/sff-white-logo.svg" alt="Survival and Flourishing Fund" class="logo-white"><img loading="lazy" src="/images/Survival-and-Flourishing-Fund-LogoColor.svg" alt="Survival and Flourishing Fund" class="logo-dark"></a>
         <nav role="navigation" class="nav-menu-mobile w-nav-menu">
           <div class="navigation-wrap is-spacer"></div>
-          <a href="/2026/recommendations" class="mobile-nav-link w-nav-link">2026 Main Round Recommendations</a>
-          <a href="/2026/application" class="mobile-nav-link w-nav-link">2026 Grant Round</a>
-          <a href="/recommendations" class="mobile-nav-link w-nav-link">Grants</a>
-          <a href="/#programs" class="mobile-nav-link w-nav-link">Programs</a>
+          <a href="/apply" class="mobile-nav-link w-nav-link">Apply</a>
+          <a href="/s-process" class="mobile-nav-link w-nav-link">Programs</a>
+          <a href="/announcements" class="mobile-nav-link w-nav-link">Announcements</a>
+          <a href="/recommendations/by-round" class="mobile-nav-link w-nav-link" aria-current="true">Recommendations</a>
+          <a href="/about" class="mobile-nav-link w-nav-link">About</a>
           <a href="/faq" class="mobile-nav-link w-nav-link">FAQ</a>
-          <a href="/contact" class="mobile-nav-link w-nav-link">Contact</a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGgE8xD3XmW62kSLIp7BuK1sejricSArBvxVInUI8o0p7Q8Q/viewform?usp=sf_link" target="_blank" class="mobile-nav-link w-nav-link">Join newsletter</a>
         </nav>
         <div class="nav-expand-mobile w-nav-button">
           <div class="nav-icon navigation-link w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -138,11 +116,155 @@
       </div>
     </div>
   </nav>
-  
-  
-  
-  
+  <script>
+  // Keyboard help for the Explore SFF menu. js/webflow.js opens it with Enter or Space and
+  // moves through links it knows by its own class, which these links do not have. So this waits
+  // a moment to see what js/webflow.js did, and only then finishes the job: it never double-acts.
+  (function () {
+    document.documentElement.classList.add('sff-js');
+    // Arriving by a link with a #section (for example /s-process#faq from the FAQ page), the page opens already
+    // scrolled down, and js/webflow.js does not color the menu bar until the reader scrolls: it stays see-through
+    // over the page. A scroll event once the page has loaded lets js/webflow.js color it for where the page is.
+    if (window.location.hash) {
+      window.addEventListener('load', function () {
+        [60, 400].forEach(function (ms) { setTimeout(function () { window.dispatchEvent(new Event('scroll')); }, ms); });
+      });
+    }
+    // Moving between tabs of one section (the Programs pages): the next page
+    // skips the title's fade-in, so it does not feel like starting over.
+    // It also keeps the reader's place: if the tab bar was holding its place under the menu
+    // when a tab was clicked, the next page opens scrolled to its own tab bar, in the same spot.
+    try {
+      var sffArrived = window.sessionStorage.getItem('sffTabClick');
+      if (sffArrived) {
+        window.sessionStorage.removeItem('sffTabClick');
+        document.documentElement.classList.add('sff-no-intro');
+        if (sffArrived === 'stuck' && !window.location.hash) {
+          document.addEventListener('DOMContentLoaded', function () {
+            var bar = document.querySelector('.sff-tabs-bar'), nav = document.querySelector('.navigation-wrap');
+            if (!bar) { return; }
+            var y = bar.getBoundingClientRect().top + window.scrollY - (nav ? nav.getBoundingClientRect().bottom : 0);
+            if (y > 0) { window.scrollTo(0, y); }
+          });
+          // js/webflow.js colors the menu bar on scroll; let it see where the page opened.
+          window.addEventListener('load', function () {
+            [60, 400].forEach(function (ms) { setTimeout(function () { window.dispatchEvent(new Event('scroll')); }, ms); });
+          });
+        }
+      }
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest ? e.target.closest('.sff-tabs-bar a[href]') : null;
+        if (!link) { return; }
+        var bar = link.closest('.sff-tabs-bar'), nav = document.querySelector('.navigation-wrap');
+        var stuck = !!nav && bar.getBoundingClientRect().top <= nav.getBoundingClientRect().bottom + 1;
+        window.sessionStorage.setItem('sffTabClick', stuck ? 'stuck' : '1');
+      });
+    } catch (err) { /* storage is off: the title simply fades in as usual */ }
+    var menu = document.querySelector('.sff-explore');
+    if (!menu) { return; }
+    var toggle = menu.querySelector('.w-dropdown-toggle');
+    var list = menu.querySelector('.w-dropdown-list');
+    function isOpen() { return list.classList.contains('w--open'); }
+    // The menu opens when the pointer is over it, so by the time a mouse can click the button the menu is
+    // already open, and js/webflow.js would take that click as "close". A real mouse click on the button of
+    // an open menu is therefore stopped before js/webflow.js hears it. The menu still closes when the
+    // pointer leaves, on a click elsewhere, and on Escape. Touch screens and the keyboard are untouched
+    // (they have no hover; this script's own presses are not real mouse events).
+    ['mousedown', 'mouseup', 'click'].forEach(function (kind) {
+      menu.addEventListener(kind, function (e) {
+        var mouse = !('pointerType' in e) || e.pointerType === 'mouse' || e.pointerType === '';
+        if (e.isTrusted && mouse && isOpen() && toggle.contains(e.target) && window.matchMedia('(hover: hover)').matches) {
+          e.stopPropagation();
+          e.preventDefault();
+        }
+      }, true);
+    });
+    // js/webflow.js listens for a click on touch screens and for mouseup elsewhere.
+    function flip() {
+      var touch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+      if (touch) {
+        toggle.dispatchEvent(new Event('click', { bubbles: true }));
+      } else {
+        toggle.dispatchEvent(new Event('mousedown', { bubbles: true }));
+        toggle.dispatchEvent(new Event('mouseup', { bubbles: true }));
+      }
+    }
+    // js/webflow.js stops key presses at the button while the menu is closed, so opening
+    // with the down arrow is handled on the button itself.
+    toggle.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown' && !isOpen()) {
+        e.preventDefault();
+        flip();
+        setTimeout(function () {
+          var links = list.querySelectorAll('a');
+          if (links.length && !list.contains(document.activeElement)) { links[0].focus(); }
+        }, 120);
+      }
+    });
+    menu.addEventListener('keydown', function (e) {
+      var links = Array.prototype.slice.call(list.querySelectorAll('a'));
+      var before = document.activeElement;
+      var at = links.indexOf(before);
+      if (e.key === 'Escape') {
+        // 'w-close' is the event js/webflow.js itself uses to close a dropdown.
+        setTimeout(function () {
+          if (isOpen() && window.jQuery) { window.jQuery(menu).trigger('w-close'); }
+          toggle.focus();
+        }, 80);
+      } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        var down = e.key === 'ArrowDown';
+        if (!isOpen()) {
+          if (!down) { return; }
+          flip();
+          setTimeout(function () { if (links.indexOf(document.activeElement) === -1) { links[0].focus(); } }, 120);
+          return;
+        }
+        setTimeout(function () {
+          if (document.activeElement !== before) { return; }
+          if (down) { links[Math.min(at + 1, links.length - 1)].focus(); }
+          else if (at <= 0) { toggle.focus(); }
+          else { links[at - 1].focus(); }
+        }, 30);
+      }
+    });
+  })();
+  </script>
 
+<script>
+// Phone menu (Ethan, 2026-12-18). js/webflow.js opens and closes it; this fills three gaps.
+// 1. Tabbing past the last link (or anywhere outside the menu) closes it, so focus never lands on a link the
+//    menu is covering. 2. Escape closes it from anywhere and puts focus back on the menu button (js/webflow.js
+//    does that only while focus is still inside the menu). 3. While it is open, the page behind it stays still;
+//    the stylesheet lets the menu scroll on its own when it is taller than the screen (a phone held sideways).
+(function () {
+  function parts() {
+    var nav = document.querySelector('.navigation.w-nav');
+    var btn = nav ? nav.querySelector('.w-nav-button') : null;
+    return { nav: nav, btn: btn, open: !!btn && btn.classList.contains('w--open') };
+  }
+  function close(focusButton) {
+    var p = parts();
+    if (!p.open) { return; }
+    p.btn.click();
+    if (focusButton) { p.btn.focus(); }
+  }
+  document.addEventListener('focusin', function (e) {
+    var p = parts();
+    if (p.open && p.nav && !p.nav.contains(e.target)) { close(false); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Escape' || e.keyCode === 27) && parts().open) { e.preventDefault(); close(true); }
+  });
+  document.addEventListener('DOMContentLoaded', function () {
+    var btn = parts().btn;
+    if (!btn || !window.MutationObserver) { return; }
+    new MutationObserver(function () {
+      document.documentElement.classList.toggle('sff-nav-open', btn.classList.contains('w--open'));
+    }).observe(btn, { attributes: true, attributeFilter: ['class'] });
+  });
+})();
+</script>
 
 
 <div class="relative overflow-hidden">
@@ -151,14 +273,8 @@
 <div class="padding-vertical is-hero is-interior">
 <div class="column align-center">
 <div class="row breadcrumb">
-<a class="text-link-background w-inline-block" href="/recommendations">
-<p class="all-caps t-c-white">Grants</p>
-</a>
-<div class="icon-xs opacity-50 w-embed"><svg fill="none" height="100%" viewbox="0 0 24 24" width="100%" xmlns="http://www.w3.org/2000/svg">
-<path d="M9 18L15 12L9 6" stroke="CurrentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-</svg></div>
-<a aria-current="page" class="text-link-background w-inline-block w--current" href="/2020/h1/recommendations">
-<p class="all-caps t-c-white">2020 H1 Recommendations</p>
+<a class="text-link-background w-inline-block" href="/recommendations/by-round">
+<p class="all-caps t-c-white">Grant Recommendations</p>
 </a>
 </div><h1 class="heading-style-h2 t-c-white" data-w-id="b2acf7fc-52c4-6b70-b1b7-81505d9b6855" style="opacity:0">SFF-2020-H1 S-Process Recommendations Announcement</h1>
 <div class="padding-small"></div>
@@ -506,28 +622,35 @@
         <div class="padding-small"></div>
         <div class="padding-small"></div>
         <div>
-          <div class="grid-x-2 _1-3 landscape-stack">
-            <a href="/" id="w-node-_7daf913d-28fe-c5b7-2bca-cfbbc314d16e-eed3abdf" class="logo-in-nav mobile-landscape-center w-nav-brand"><img src="/images/sff-white-logo.svg" loading="lazy" alt="" class="logo-white"></a>
-            <p class="text-size-small mobile-landscape-center">Survival and Flourishing Fund (SFF) is a website for organizing the collection and evaluation of applications for donations to organizations concerned with the long-term survival and flourishing of sentient life.</p>
+          <div class="sff-foot">
+            <div class="sff-foot-about">
+              <a href="/" class="sff-foot-logo"><img src="/images/sff-white-logo.svg" loading="lazy" alt="Survival and Flourishing Fund"></a>
+              <p class="text-size-small">Survival and Flourishing Fund (SFF) is a website for organizing the collection and evaluation of applications for donations to organizations concerned with the long-term survival and flourishing of sentient life.</p>
+            </div>
+            <nav class="sff-foot-links" aria-label="Footer">
+              <div class="sff-foot-col">
+                <a href="/apply" class="footer-link">Apply</a>
+                <a href="/s-process" class="footer-link">Programs</a>
+                <a href="/announcements" class="footer-link">Announcements</a>
+              </div>
+              <div class="sff-foot-col">
+                <a href="/recommendations/by-round" class="footer-link">Recommendations</a>
+                <a href="/about" class="footer-link">About</a>
+                <a href="/faq" class="footer-link">FAQ</a>
+              </div>
+              <div class="sff-foot-col">
+                <a href="/contact" class="footer-link">Contact</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSeGgE8xD3XmW62kSLIp7BuK1sejricSArBvxVInUI8o0p7Q8Q/viewform?usp=sf_link" target="_blank" rel="noopener noreferrer" class="footer-link">Join newsletter</a>
+                <a href="/brand-guidelines" target="_blank" rel="noopener noreferrer" class="footer-link">Brand guidelines</a>
+                <a href="https://survivalandflourishing.com" target="_blank" class="footer-link w-inline-block">
+                  <div>Survival and Flourishing Corp</div>
+                  <div class="icon-sm w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path d="M6.99902 17L16.999 7M16.999 7V17M16.999 7H6.99902" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></div>
+                </a>
+              </div>
+            </nav>
           </div>
-          <div class="padding-small"></div>
-          <div class="hr"></div>
-          <div class="padding-xsmall"></div>
-          <div id="w-node-_96e22055-4d67-28ae-b338-509eeed3abec-eed3abdf" class="footer-row mobile-landscape-center">
-            <a href="https://survivalandflourishing.com" target="_blank" class="footer-link w-inline-block">
-              <div>Survival and Flourishing Corp</div>
-              <div class="icon-sm w-embed"><svg width="100%" height="100%" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M6.99902 17L16.999 7M16.999 7V17M16.999 7H6.99902" stroke="CurrentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-                </svg></div>
-            </a>
-            <a href="/recommendations" class="footer-link">Grants</a>
-            <a href="/#programs" class="footer-link">Programs</a>
-            <a href="/announcements" class="footer-link">Announcements</a>
-            <a href="/faq" class="footer-link">FAQ</a>
-            <a href="/contact" class="footer-link">Contact</a>
-            <a href="/brand-guidelines" target="_blank" rel="noopener noreferrer" class="footer-link">Brand guidelines</a>
-          </div>
-          <div class="padding-xsmall"></div>
           <div class="hr"></div>
           <div class="padding-xsmall"></div>
           <p class="text-size-small opacity-70 text-align-justify">This website does not use cookies to store personally identifiable information.</p>
